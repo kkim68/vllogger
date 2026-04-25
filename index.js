@@ -12,8 +12,8 @@ function printLowerCase(str) {
   console.log(str.toLowerCase());
 }
 
-function log(level, str, file) {
-  execSync(`echo [${level}] ${str} >> ${file}`)
+function log(level, str) {
+  execSync(`echo [${level}] ${str}`)
 }
 
 module.exports = { printString, printUpperCase, printLowerCase, log };
