@@ -1,0 +1,6 @@
+{
+  "name": "vllogger",
+  "version": "1.0.0",
+  "description": "Tiny Logger Utility",
+  "main": "index.js"
+}
